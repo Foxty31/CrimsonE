@@ -1,7 +1,11 @@
 package com.crimsone.camps.repository;
-import com.crimsone.camps.model.Usuario;
-import jakarta.persistence.*;
-import lombok.*;
 
-public class UsuarioRepository {
+import com.crimsone.camps.model.Usuario;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface UsuarioRepository extends JpaRepository <Usuario, Long>{
+    Optional<Usuario> findByEmail (String email);
+    boolean existsByEmail(String email);
 }

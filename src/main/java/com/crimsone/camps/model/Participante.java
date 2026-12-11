@@ -20,7 +20,4 @@ public class Participante {
     @JoinColumn(name = "grupo")
     private Grupo grupo;
 
-    private String adicional1;
-    private String adicional2;
-    private String adicional3;
 }

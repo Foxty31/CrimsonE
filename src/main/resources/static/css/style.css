@@ -1,0 +1,97 @@
+:root {
+    --bg: #14090c;
+    --card: #1f1014;
+    --crimson: #dc143c;
+    --crimson-hover: #b50f31;
+    --text: #f2e9eb;
+    --muted: #a8949a;
+    --border: #3a2229;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+}
+
+.card {
+    width: 100%;
+    max-width: 380px;
+    padding: 32px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.card h1 {
+    margin: 0 0 24px;
+    font-size: 1.6rem;
+}
+
+.card input {
+    width: 100%;
+    margin-bottom: 14px;
+    padding: 12px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 1rem;
+}
+
+.card input:focus {
+    outline: none;
+    border-color: var(--crimson);
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--crimson);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--crimson-hover);
+}
+
+.link {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.link:hover {
+    color: var(--crimson);
+}
+
+.msg-erro {
+    padding: 10px;
+    margin-bottom: 14px;
+    background: rgba(220, 20, 60, 0.15);
+    border-radius: 8px;
+    color: #ff8fa5;
+}
+
+.msg-ok {
+    padding: 10px;
+    margin-bottom: 14px;
+    background: rgba(60, 180, 100, 0.15);
+    border-radius: 8px;
+    color: #8fe0ad;
+}
